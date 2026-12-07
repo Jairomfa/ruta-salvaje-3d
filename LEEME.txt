@@ -29,7 +29,7 @@ CONTROLES
 
 INSTALACIÓN
 JUGAR EN WINDOWS 11
-Al extraer el ZIP, encontrarás el Manual de usuario y documentación técnica en PDF, Documentacion_Ruta_Salvaje_3D.pdf, en la carpeta principal.
+Al extraer el ZIP, encontrarás el Manual de usuario y documentación técnica en PDF, Manual_Ruta_Salvaje_3D.pdf, en la carpeta principal.
 1. Descarga RutaSalvaje3D_Windows.zip desde la sección Releases del repositorio.
 2. Extrae el ZIP completo en una carpeta nueva; no ejecutes el .exe desde el archivo comprimido.
 3. Abre RutaSalvaje3D.exe. El paquete incluye Java para Windows x64, por lo que no necesitas instalar Java ni Processing.

@@ -10,9 +10,9 @@ El proyecto fue realizado por Jairo Cornelio Maldonado Fuentes con apoyo puntual
 
 ## Documentación
 
-El [Manual de usuario y documentación técnica en PDF](Documentacion_Ruta_Salvaje_3D.pdf) está en la carpeta principal del proyecto para encontrarlo al extraer el ZIP. También se incluye la versión editable en [DOCX](documentacion/Documentacion_Ruta_Salvaje_3D.docx).
+El [Manual de usuario y documentación técnica en PDF](Manual_Ruta_Salvaje_3D.pdf) está en la carpeta principal del proyecto para encontrarlo al extraer el ZIP. También se incluye la versión editable en [DOCX](documentacion/Documentacion_Ruta_Salvaje_3D.docx).
 
-Descarga directa del PDF: [Documentacion_Ruta_Salvaje_3D.pdf](https://github.com/Jairomfa/ruta-salvaje-3d/releases/latest/download/Documentacion_Ruta_Salvaje_3D.pdf).
+Descarga directa del PDF: [Manual_Ruta_Salvaje_3D.pdf](https://github.com/Jairomfa/ruta-salvaje-3d/releases/latest/download/Manual_Ruta_Salvaje_3D.pdf).
 
 ## ¿Qué hace el juego?
 
@@ -68,7 +68,7 @@ En este proyecto el export de Windows requiere un runtime **Windows x64**. No di
 
 ```text
 Plataformas3D/
-├── Documentacion_Ruta_Salvaje_3D.pdf  # informe visible al extraer el ZIP
+├── Manual_Ruta_Salvaje_3D.pdf  # manual visible al extraer el ZIP
 ├── Plataformas3D.pde          # código del juego
 ├── data/                      # fondos, sonidos y preferencias locales
 ├── documentacion/             # informe académico DOCX y PDF
