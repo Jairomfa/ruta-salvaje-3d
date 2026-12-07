@@ -10,7 +10,7 @@ El proyecto fue realizado por Jairo Cornelio Maldonado Fuentes con apoyo puntual
 
 ## Documentación
 
-El [informe en PDF](Documentacion_Ruta_Salvaje_3D.pdf) está en la carpeta principal del proyecto para encontrarlo al extraer el ZIP. También se incluye el [informe editable en DOCX](documentacion/Documentacion_Ruta_Salvaje_3D.docx).
+El [Manual de usuario y documentación técnica en PDF](Documentacion_Ruta_Salvaje_3D.pdf) está en la carpeta principal del proyecto para encontrarlo al extraer el ZIP. También se incluye la versión editable en [DOCX](documentacion/Documentacion_Ruta_Salvaje_3D.docx).
 
 Descarga directa del PDF: [Documentacion_Ruta_Salvaje_3D.pdf](https://github.com/Jairomfa/ruta-salvaje-3d/releases/latest/download/Documentacion_Ruta_Salvaje_3D.pdf).
 
