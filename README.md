@@ -2,6 +2,18 @@
 
 Videojuego de plataformas en 3D desarrollado en Processing 4 (modo Java, renderizador P3D) como proyecto académico de Graficación del Tecnológico Nacional de México, Campus Chilpancingo.
 
+## Inspiración y apoyo durante el desarrollo
+
+Como referencia general de género y mecánicas se tomó **Banana Kong**, un endless runner con carrera, saltos, obstáculos y recolección de bananas ([página oficial de FDG Entertainment](https://www.fdg-entertainment.com/games/banana-kong/) y [ficha de Google Play](https://play.google.com/store/apps/details/Banana_Kong?id=com.fdgentertainment.bananakong&hl=en_SG)). Ruta Salvaje 3D reinterpreta esa idea como un proyecto académico independiente en 3D, con pista, mundos, ajustes y objetivo propios; no es un producto oficial ni está afiliado con FDG Entertainment o Gamaga.
+
+El proyecto fue realizado por Jairo Cornelio Maldonado Fuentes con apoyo puntual de Manus, asistente de IA, para consultas de programación, depuración, documentación y preparación de la distribución. El alcance, las decisiones y la revisión final corresponden al estudiante.
+
+## Documentación
+
+El [informe en PDF](Documentacion_Ruta_Salvaje_3D.pdf) está en la carpeta principal del proyecto para encontrarlo al extraer el ZIP. También se incluye el [informe editable en DOCX](documentacion/Documentacion_Ruta_Salvaje_3D.docx).
+
+Descarga directa del PDF: [Documentacion_Ruta_Salvaje_3D.pdf](https://github.com/Jairomfa/ruta-salvaje-3d/releases/latest/download/Documentacion_Ruta_Salvaje_3D.pdf).
+
 ## ¿Qué hace el juego?
 
 El jugador guía a un mono explorador por un puente de madera suspendido entre tres mundos: Selva Esmeralda, Río Perdido y Ruinas Doradas. El objetivo es recorrer cada nivel, esquivar obstáculos, recoger bananas automáticamente al pasar cerca, conservar las vidas y reunir la runa que abre el portal al siguiente mundo.
@@ -56,6 +68,7 @@ En este proyecto el export de Windows requiere un runtime **Windows x64**. No di
 
 ```text
 Plataformas3D/
+├── Documentacion_Ruta_Salvaje_3D.pdf  # informe visible al extraer el ZIP
 ├── Plataformas3D.pde          # código del juego
 ├── data/                      # fondos, sonidos y preferencias locales
 ├── documentacion/             # informe académico DOCX y PDF
