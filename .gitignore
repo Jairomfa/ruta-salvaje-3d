@@ -1,0 +1,16 @@
+# Preferencias generadas al ejecutar el juego
+/data/ajustes.json
+
+# Salidas locales de Processing
+/application.*
+/exports/
+/dist/
+/build/
+
+# Archivos de compilación Java
+*.class
+*.log
+
+# Temporales del sistema/editor
+.DS_Store
+Thumbs.db

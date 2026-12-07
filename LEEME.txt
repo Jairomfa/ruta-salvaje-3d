@@ -1,0 +1,55 @@
+RUTA SALVAJE 3D
+Aventura de plataformas para Processing
+
+PRESENTACIÓN
+Juego original de recorrido lateral y profundidad en 3D que abre a pantalla completa. Corre por una ruta elevada entre tres mundos ilustrados: Selva Esmeralda, Río Perdido y Ruinas Doradas. El mono explorador gira suavemente en la pantalla inicial y, durante la partida, mira hacia donde avanza y acompaña con giros los cambios de carril. El puente de madera sigue tramos planos, subidas y bajadas; la longitud y el ancho de las tablas son configurables.
+
+Elige el color del personaje desde el menú antes de jugar: CACAO, SOLAR o VIOLETA. Cada opción cambia el pelaje y la ropa del mono, y la selección se conserva para la siguiente sesión. También puedes afinar los tonos desde Ajustes.
+
+RECORRIDO Y DESAFÍOS
+Mueve al mono explorador entre carriles para esquivar troncos, maleza espinosa y rocas. Salta las separaciones entre plataformas cuando ajustes las tablas a menor longitud. Cada mundo tiene ocho obstáculos, doce bananas que se recogen automáticamente al pasar cerca, una runa que abre el portal y una bola rodante que puede golpearte. Conserva tus tres vidas y completa los tres mundos para terminar la aventura.
+
+AJUSTES
+En la pantalla inicial, pulsa el engrane de la esquina superior derecha. Los deslizadores cambian al instante y se guardan en data/ajustes.json. Puedes modificar:
+- Largo de las tablas y ancho de la pista.
+- Tamaño del personaje, de los obstáculos y de la bola rodante.
+- Tono de la madera, pelaje y ropa del mono.
+- Zoom de cámara, dificultad y volumen de los efectos.
+El botón RESTABLECER recupera los valores iniciales. Los cambios de tamaño se aplican tanto al modelo visible como a sus zonas de colisión y, para las plataformas, al apoyo del personaje.
+
+CONTROLES
+- Enter o clic en JUGAR: iniciar desde el menú.
+- Clic en CACAO, SOLAR o VIOLETA: elegir color del mono.
+- A/D: avanzar o retroceder.
+- Flechas izquierda/derecha: moverse entre carriles; el mono orienta el cuerpo hacia el sentido del movimiento.
+- Espacio o W: saltar.
+- + o =: acercar la cámara; - o _: alejarla.
+- R: reiniciar la partida.
+- En AJUSTES: arrastra los deslizadores; VOLVER regresa al menú.
+
+INSTALACIÓN
+JUGAR EN WINDOWS 11
+1. Descarga RutaSalvaje3D_Windows.zip desde la sección Releases del repositorio.
+2. Extrae el ZIP completo en una carpeta nueva; no ejecutes el .exe desde el archivo comprimido.
+3. Abre RutaSalvaje3D.exe. El paquete incluye Java para Windows x64, por lo que no necesitas instalar Java ni Processing.
+4. Conserva juntas las carpetas data, lib y java con el ejecutable. Pulsa Esc para salir.
+
+Si Windows muestra un aviso de SmartScreen, considera que el ejecutable no está firmado digitalmente y ejecútalo solo si confías en la fuente de descarga.
+
+ABRIR Y EJECUTAR EL CÓDIGO
+1. Instala Processing 4.5.8 y selecciona el modo Java.
+2. Abre la carpeta del sketch y carga Plataformas3D.pde.
+3. Pulsa Run (▶). El juego solicita pantalla completa con fullScreen(P3D) como primera instrucción de setup().
+
+No agregues una función settings() ni una llamada size(): son configuraciones alternativas y pueden causar el error “Duplicate method settings()”. El proyecto tiene una sola pestaña .pde; abre esta carpeta nueva y no la combines con otras copias del sketch. Los fondos y sonidos están incluidos en data/; no se requieren bibliotecas externas. Los ajustes se conservan en el equipo después de cerrar el juego.
+
+VOLVER A EXPORTAR PARA WINDOWS
+En Processing 4.5.8, elige File > Export Application, selecciona Windows 64-bit y activa la opción para incluir Java. Conserva juntos el .exe y las carpetas data, lib y java. Comprímelos en un ZIP para compartirlos.
+
+En Processing 4.4.3 y posterior, la CLI oficial se llama processing cli. Ejemplo:
+processing cli --sketch=<carpeta-del-sketch> --output=<carpeta-de-salida> --variant=windows-amd64 --export
+
+Al exportar desde Linux, comprueba que el paquete incluya Java para Windows x64; no distribuyas por error el runtime Linux. Para abrir el proyecto fuente, descarga Plataformas3D.zip desde el repositorio o la sección de archivos.
+
+RECURSOS
+Fondos: fondo_selva.jpg, fondo_rio.jpg y fondo_ruinas.jpg. Efectos: coin.wav, jump.wav, hit.wav, level.wav, finish.wav y crystal.wav.
