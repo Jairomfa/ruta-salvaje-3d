@@ -7,7 +7,7 @@ Juego original de recorrido lateral y profundidad en 3D que abre a pantalla comp
 Elige el color del personaje desde el menú antes de jugar: CACAO, SOLAR o VIOLETA. Cada opción cambia el pelaje y la ropa del mono, y la selección se conserva para la siguiente sesión. También puedes afinar los tonos desde Ajustes.
 
 RECORRIDO Y DESAFÍOS
-Mueve al mono explorador entre carriles para esquivar troncos, maleza espinosa y rocas. Salta las separaciones entre plataformas cuando ajustes las tablas a menor longitud. Cada mundo tiene ocho obstáculos, doce bananas que se recogen automáticamente al pasar cerca, una runa que abre el portal y una bola rodante que puede golpearte. Conserva tus tres vidas y completa los tres mundos para terminar la aventura.
+Mueve al mono explorador entre carriles para esquivar troncos, maleza espinosa y rocas. Salta las separaciones entre plataformas cuando ajustes las tablas a menor longitud. Cada mundo tiene ocho obstáculos, doce bananas que se recogen automáticamente al pasar cerca, una runa opcional y una bola rodante que puede golpearte. Basta llegar al portal para avanzar al siguiente mundo. Conserva tus tres vidas y completa los tres mundos para terminar la aventura.
 
 AJUSTES
 En la pantalla inicial, pulsa el engrane de la esquina superior derecha. Los deslizadores cambian al instante y se guardan en data/ajustes.json. Puedes modificar:

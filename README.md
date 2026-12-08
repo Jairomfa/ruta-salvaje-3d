@@ -16,7 +16,7 @@ Descarga directa del PDF: [Manual_Ruta_Salvaje_3D.pdf](https://github.com/Jairom
 
 ## ¿Qué hace el juego?
 
-El jugador guía a un mono explorador por un puente de madera suspendido entre tres mundos: Selva Esmeralda, Río Perdido y Ruinas Doradas. El objetivo es recorrer cada nivel, esquivar obstáculos, recoger bananas automáticamente al pasar cerca, conservar las vidas y reunir la runa que abre el portal al siguiente mundo.
+El jugador guía a un mono explorador por un puente de madera suspendido entre tres mundos: Selva Esmeralda, Río Perdido y Ruinas Doradas. El objetivo es recorrer cada nivel, esquivar obstáculos, recoger bananas automáticamente al pasar cerca y conservar las vidas. Las runas se pueden recoger como objetos extra, pero basta llegar al portal para continuar al siguiente mundo.
 
 La pista combina tramos planos, subidas y bajadas. El personaje gira hacia el sentido de su movimiento y cambia de orientación al moverse entre carriles. El menú permite elegir entre tres apariencias —Cacao, Solar y Violeta—. En Ajustes se pueden cambiar, entre otros valores, el ancho de la pista, la longitud de las tablas, el tamaño de los elementos, el zoom, la dificultad y el volumen. Las preferencias se guardan localmente.
 

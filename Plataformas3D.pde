@@ -644,7 +644,6 @@ void revisarReliquia() {
 }
 
 void completarNivel() {
-  if (!reliquiaNivel) { jugadorX=META_X-36; return; }
   if (nivel==3) {
     estado=VICTORIA; tocar(sonidoFin);
   } else {
@@ -675,9 +674,9 @@ void dibujarHUD() {
   fill(255); textAlign(RIGHT,CENTER); textSize(13*s); text("RUTA",width-27*s,62*s);
   fill(248); textAlign(CENTER,CENTER); textSize(14*s);
   text("A/D AVANZAR    ←/→ CARRIL    ESPACIO SALTAR",width/2,height-21*s);
-  if (!reliquiaNivel && jugadorX>META_X-260) {
+  if (jugadorX>META_X-260) {
     fill(8,23,18,220); rect(width/2-226*s,20*s,452*s,39*s,12*s);
-    fill(255,226,143); textSize(15*s); text("RECOGE LA RUNA PARA ABRIR EL PORTAL",width/2,40*s);
+    fill(255,226,143); textSize(15*s); text("LLEGA AL PORTAL PARA CONTINUAR",width/2,40*s);
   }
 }
 
@@ -710,7 +709,7 @@ void dibujarMenu() {
   fill(255,213,94); textAlign(CENTER,CENTER); textSize(48*s);
   text("RUTA SALVAJE",width/2,height/2-132*s);
   fill(190,245,190); textSize(22*s); text("AVENTURA DE PLATAFORMAS 3D",width/2,height/2-61*s);
-  fill(255); textSize(18*s); text("Corre por la jungla, salta los peligros y reúne las runas.",width/2,height/2-20*s);
+  fill(255); textSize(18*s); text("Corre por la jungla, salta los peligros y llega al portal.",width/2,height/2-20*s);
   fill(255,225,143); textSize(23*s); text("PULSA ENTER O HAZ CLIC PARA JUGAR",width/2,height/2+27*s);
   fill(231); textSize(14*s); text("A/D avanzar · flechas cambiar de carril · espacio saltar",width/2,height/2+67*s);
   fill(255,225,143); textSize(15*s); text("ELIGE EL COLOR DE TU MONO",width/2,height/2+101*s);
@@ -918,7 +917,7 @@ void mouseReleased() {
 void dibujarTransicion() {
   float s=escalaUI();
   dibujarPanel(width/2-310*s,height/2-108*s,620*s,216*s,22*s);
-  fill(255,220,112); textAlign(CENTER,CENTER); textSize(35*s); text("¡RUNA ENCONTRADA!",width/2,height/2-48*s);
+  fill(255,220,112); textAlign(CENTER,CENTER); textSize(35*s); text("¡PORTAL ALCANZADO!",width/2,height/2-48*s);
   fill(248); textSize(20*s); text(nombreNivel(nivel+1),width/2,height/2+5*s);
   fill(206,231,197); textSize(15*s); text("El siguiente tramo de la jungla te espera…",width/2,height/2+54*s);
 }
